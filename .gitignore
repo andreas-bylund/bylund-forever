@@ -1,0 +1,4 @@
+*.zip
+*.bak
+__pycache__/
+PLAN.md

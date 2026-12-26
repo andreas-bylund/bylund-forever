@@ -1,0 +1,86 @@
+## Interface: 16001
+## Title: Bylund Forever
+## Notes: Made for players with two WoW accounts. The accounts talk to each other in the game, so gold, items, gear, recipes and cooldowns of all your characters are in one window. /bylund
+## Author: Andreas Bylund
+## Version: 0.23.4
+## OptionalDeps: Auctionator, NaowhForever, EllesmereUI, CraftCooldowns, RestedAlts
+## X-License: GPL-3.0-or-later
+## X-Category: Professions
+## X-Website: https://bylundgg.com/
+## X-Discord: https://discord.gg/jhtQpjRaYW
+## SavedVariables: BylundForeverDB
+## IconTexture: Interface\AddOns\BylundForever\Media\Icon.tga
+
+# BylundUI components (embedded copies, in BylundUI's own load order; each file fills ns.W)
+Libs\BylundUI\Theme.lua
+Libs\BylundUI\Skin.lua
+Libs\BylundUI\NaowhSkin.lua
+Libs\BylundUI\Base.lua
+Libs\BylundUI\Util.lua
+Libs\BylundUI\Buttons.lua
+Libs\BylundUI\Window.lua
+Libs\BylundUI\SideMenu.lua
+Libs\BylundUI\Header.lua
+Libs\BylundUI\Lists.lua
+Libs\BylundUI\Table.lua
+Libs\BylundUI\Popup.lua
+Libs\BylundUI\Dialogs.lua
+Libs\BylundUI\Minimap.lua
+Libs\BylundUI\Chart.lua
+
+Locale.lua
+Store\Base.lua
+Store\Snap.lua
+Store\Log.lua
+Store\Sync.lua
+Core.lua
+Import.lua
+Comm.lua
+Forget.lua
+Gold.lua
+Ledger.lua
+ImportProfiteer.lua
+Prices.lua
+Inventory.lua
+Lockouts.lua
+Recipes.lua
+Gear.lua
+ItemTip.lua
+ItemHistory.lua
+History.lua
+Leveling.lua
+UI\Home.lua
+UI\Overview.lua
+UI\Ledger.lua
+UI\Items.lua
+UI\Recipes.lua
+UI\History.lua
+UI\Leveling.lua
+UI\Characters.lua
+UI\Character.lua
+UI\Sync.lua
+UI\Settings.lua
+UI\Shell.lua
+
+# Modules: Cooldowns (from CraftCooldowns) and Rested (from RestedAlts), each in its own namespace
+Modules\Module.lua
+Modules\Cooldowns\Cooldowns.lua
+Modules\Cooldowns\Locale.lua
+Modules\Cooldowns\Store.lua
+Modules\Cooldowns\Prices.lua
+Modules\Cooldowns\PriceLog.lua
+Modules\Cooldowns\Scanner.lua
+Modules\Cooldowns\Alerts.lua
+Modules\Cooldowns\UI_List.lua
+Modules\Cooldowns\UI_Ready.lua
+Modules\Cooldowns\Module.lua
+Modules\Rested\Locale.lua
+Modules\Rested\Store.lua
+Modules\Rested\Scanner.lua
+Modules\Rested\Alerts.lua
+Modules\Rested\UI_List.lua
+Modules\Rested\UI_Ready.lua
+Modules\Rested\Module.lua
+
+# The shared pop-up: after the modules, so their own checks run first
+UI\Away.lua
